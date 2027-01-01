@@ -9,7 +9,8 @@
 - `p6m7g8-actions/p6-aws-setup` Centralized wrapper around aws-actions/configure-aws-credentials
 - `p6m7g8-actions/p6-cdk-build` P6 GHA: Builds a CDK App
 - `p6m7g8-actions/p6-cdk-construct-build` P6 GHA: Builds a CDK Construct
-- `p6m7g8-actions/p6-cdk-construct-release` P6 GHA: Releases and Publishes a CDK Construct to NPMJS, PYPI, Nuget, GoLang, Maven
+- `p6m7g8-actions/p6-cdk-construct-release` P6 GHA: Releases and Publishes a CDK Construct
+  to NPMJS, PYPI, Nuget, GoLang, Maven
 - `p6m7g8-actions/p6-cdk-construct-upgrade` Upgrades dependencies for a CDK Construct and opens a PR
 - `p6m7g8-actions/p6-cdk-deploy` P6 GHA: Deploys a CDK Application to AWS
 - `p6m7g8-actions/p6-cdk-upgrade` P6 GHA: Upgrade Dependencies for a CDK App

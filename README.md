@@ -18,6 +18,7 @@
 - `p6m7g8-actions/p6-cdktf-deploy` P6 GHA: Builds a CDKTF App
 - `p6m7g8-actions/p6-cdktf-upgrade` P6 GHA: Upgrade Dependencies for a CDK App
 - `p6m7g8-actions/p6-code-review` P6 GHA: Claude Code review
+- `p6m7g8-actions/p6-dotfiles-build` P6 GHA: Builds a p6df- plugin
 - `p6m7g8-actions/p6-gh-pr-approve` P6 GHA: PR Auto Approver
 - `p6m7g8-actions/p6-gh-pr-enqueue` P6 GHA: Enqueue PR to Merge Queue (after CI)
 - `p6m7g8-actions/p6-gh-pr-expire` P6 GHA: Stale
@@ -39,4 +40,3 @@
 - `p6m7g8-actions/p6-spelling-lint` P6 GHA: Spellcheck
 - `p6m7g8-actions/p6-uv-upgrade` Upgrade dependencies in uv.lock and open a pull request
 - `p6m7g8-actions/p6-yaml-lint` P6 GHA: Yamllint
-- `p6m7g8-actions/p6df-build` P6 GHA: Builds a p6df- plugin
